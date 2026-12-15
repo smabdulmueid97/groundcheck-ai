@@ -1,0 +1,106 @@
+{
+  "claims": 72,
+  "correct": 61,
+  "accuracy": 0.8472,
+  "per_label": {
+    "supported": {
+      "correct": 20,
+      "total": 24,
+      "recall": 0.8333
+    },
+    "partial": {
+      "correct": 22,
+      "total": 24,
+      "recall": 0.9167
+    },
+    "unsupported": {
+      "correct": 19,
+      "total": 24,
+      "recall": 0.7917
+    }
+  },
+  "confusion": {
+    "supported": {
+      "supported": 20,
+      "partial": 4
+    },
+    "partial": {
+      "partial": 22,
+      "supported": 1,
+      "unsupported": 1
+    },
+    "unsupported": {
+      "unsupported": 19,
+      "partial": 5
+    }
+  },
+  "mistakes": [
+    {
+      "id": "02-unsupported",
+      "label": "unsupported",
+      "predicted": "partial",
+      "score": 0.2531
+    },
+    {
+      "id": "03-partial",
+      "label": "partial",
+      "predicted": "supported",
+      "score": 0.7303
+    },
+    {
+      "id": "03-unsupported",
+      "label": "unsupported",
+      "predicted": "partial",
+      "score": 0.2309
+    },
+    {
+      "id": "04-supported",
+      "label": "supported",
+      "predicted": "partial",
+      "score": 0.4645
+    },
+    {
+      "id": "05-unsupported",
+      "label": "unsupported",
+      "predicted": "partial",
+      "score": 0.2624
+    },
+    {
+      "id": "08-supported",
+      "label": "supported",
+      "predicted": "partial",
+      "score": 0.5203
+    },
+    {
+      "id": "17-supported",
+      "label": "supported",
+      "predicted": "partial",
+      "score": 0.5776
+    },
+    {
+      "id": "18-supported",
+      "label": "supported",
+      "predicted": "partial",
+      "score": 0.4465
+    },
+    {
+      "id": "20-partial",
+      "label": "partial",
+      "predicted": "unsupported",
+      "score": 0.1389
+    },
+    {
+      "id": "23-unsupported",
+      "label": "unsupported",
+      "predicted": "partial",
+      "score": 0.2958
+    },
+    {
+      "id": "24-unsupported",
+      "label": "unsupported",
+      "predicted": "partial",
+      "score": 0.3456
+    }
+  ],
+  "note": "Hand written synthetic benchmark. Claims were written for this project, so the score measures this set only."
+}
