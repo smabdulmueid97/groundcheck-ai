@@ -1,0 +1,434 @@
+[
+  {
+    "id": "01-supported",
+    "source": "The library opens at 8 in the morning on weekdays and closes at 10 at night. Members can borrow up to six books for three weeks.",
+    "claim": "Members may borrow six books for three weeks.",
+    "label": "supported"
+  },
+  {
+    "id": "01-partial",
+    "source": "The library opens at 8 in the morning on weekdays and closes at 10 at night. Members can borrow up to six books for three weeks.",
+    "claim": "Members may borrow six books for three weeks and reserve study rooms online.",
+    "label": "partial"
+  },
+  {
+    "id": "01-unsupported",
+    "source": "The library opens at 8 in the morning on weekdays and closes at 10 at night. Members can borrow up to six books for three weeks.",
+    "claim": "The library runs a free cafe for members on the ground floor.",
+    "label": "unsupported"
+  },
+  {
+    "id": "02-supported",
+    "source": "The ferry to the island leaves the harbour every 45 minutes. A return ticket costs 18 dollars for adults and 9 dollars for children.",
+    "claim": "An adult return ticket on the ferry costs 18 dollars.",
+    "label": "supported"
+  },
+  {
+    "id": "02-partial",
+    "source": "The ferry to the island leaves the harbour every 45 minutes. A return ticket costs 18 dollars for adults and 9 dollars for children.",
+    "claim": "An adult return ticket costs 18 dollars and includes a guided island tour.",
+    "label": "partial"
+  },
+  {
+    "id": "02-unsupported",
+    "source": "The ferry to the island leaves the harbour every 45 minutes. A return ticket costs 18 dollars for adults and 9 dollars for children.",
+    "claim": "The ferry carries cars and trucks across to the island.",
+    "label": "unsupported"
+  },
+  {
+    "id": "03-supported",
+    "source": "Our team shipped the new checkout page in March. Cart abandonment fell from 41 percent to 33 percent in the first month.",
+    "claim": "Cart abandonment dropped to 33 percent after the new checkout page shipped.",
+    "label": "supported"
+  },
+  {
+    "id": "03-partial",
+    "source": "Our team shipped the new checkout page in March. Cart abandonment fell from 41 percent to 33 percent in the first month.",
+    "claim": "Cart abandonment fell to 33 percent and revenue doubled in the first month.",
+    "label": "partial"
+  },
+  {
+    "id": "03-unsupported",
+    "source": "Our team shipped the new checkout page in March. Cart abandonment fell from 41 percent to 33 percent in the first month.",
+    "claim": "The checkout page now supports payment in twelve currencies.",
+    "label": "unsupported"
+  },
+  {
+    "id": "04-supported",
+    "source": "The museum holds 24000 photographs dating from 1890 to 1975. The oldest photograph shows the harbour in winter.",
+    "claim": "The museum collection includes 24000 photographs.",
+    "label": "supported"
+  },
+  {
+    "id": "04-partial",
+    "source": "The museum holds 24000 photographs dating from 1890 to 1975. The oldest photograph shows the harbour in winter.",
+    "claim": "The museum holds 24000 photographs and lends them to schools each term.",
+    "label": "partial"
+  },
+  {
+    "id": "04-unsupported",
+    "source": "The museum holds 24000 photographs dating from 1890 to 1975. The oldest photograph shows the harbour in winter.",
+    "claim": "Visitors can print copies of any photograph for five dollars.",
+    "label": "unsupported"
+  },
+  {
+    "id": "05-supported",
+    "source": "Rainfall in the valley reached 112 millimetres in November. Farmers delayed planting until the soil dried in early December.",
+    "claim": "November rainfall in the valley was 112 millimetres.",
+    "label": "supported"
+  },
+  {
+    "id": "05-partial",
+    "source": "Rainfall in the valley reached 112 millimetres in November. Farmers delayed planting until the soil dried in early December.",
+    "claim": "Rainfall reached 112 millimetres and flooded three villages in November.",
+    "label": "partial"
+  },
+  {
+    "id": "05-unsupported",
+    "source": "Rainfall in the valley reached 112 millimetres in November. Farmers delayed planting until the soil dried in early December.",
+    "claim": "The valley recorded its hottest November in fifty years.",
+    "label": "unsupported"
+  },
+  {
+    "id": "06-supported",
+    "source": "The clinic offers vaccination appointments on Tuesday and Thursday mornings. Patients should bring their health card to every visit.",
+    "claim": "Vaccination appointments run on Tuesday and Thursday mornings.",
+    "label": "supported"
+  },
+  {
+    "id": "06-partial",
+    "source": "The clinic offers vaccination appointments on Tuesday and Thursday mornings. Patients should bring their health card to every visit.",
+    "claim": "Vaccination appointments run on Tuesday mornings and walk in patients are welcome.",
+    "label": "partial"
+  },
+  {
+    "id": "06-unsupported",
+    "source": "The clinic offers vaccination appointments on Tuesday and Thursday mornings. Patients should bring their health card to every visit.",
+    "claim": "The clinic provides free dental checkups for children under twelve.",
+    "label": "unsupported"
+  },
+  {
+    "id": "07-supported",
+    "source": "The software update fixes a crash when exporting large files. It also reduces startup time from nine seconds to four seconds.",
+    "claim": "The update cuts startup time to four seconds.",
+    "label": "supported"
+  },
+  {
+    "id": "07-partial",
+    "source": "The software update fixes a crash when exporting large files. It also reduces startup time from nine seconds to four seconds.",
+    "claim": "The update cuts startup time to four seconds and adds dark mode support.",
+    "label": "partial"
+  },
+  {
+    "id": "07-unsupported",
+    "source": "The software update fixes a crash when exporting large files. It also reduces startup time from nine seconds to four seconds.",
+    "claim": "The update is available for phones and tablets this week.",
+    "label": "unsupported"
+  },
+  {
+    "id": "08-supported",
+    "source": "The marathon route passes through five neighbourhoods and finishes at the stadium. About 8000 runners took part last year.",
+    "claim": "Roughly 8000 runners joined the marathon last year.",
+    "label": "supported"
+  },
+  {
+    "id": "08-partial",
+    "source": "The marathon route passes through five neighbourhoods and finishes at the stadium. About 8000 runners took part last year.",
+    "claim": "About 8000 runners took part and the winner finished in two hours.",
+    "label": "partial"
+  },
+  {
+    "id": "08-unsupported",
+    "source": "The marathon route passes through five neighbourhoods and finishes at the stadium. About 8000 runners took part last year.",
+    "claim": "The marathon winner received a prize of 50000 dollars.",
+    "label": "unsupported"
+  },
+  {
+    "id": "09-supported",
+    "source": "The orchard grows apples, pears and plums on 14 hectares. Harvest season runs from late August to early October.",
+    "claim": "The orchard covers 14 hectares of apples, pears and plums.",
+    "label": "supported"
+  },
+  {
+    "id": "09-partial",
+    "source": "The orchard grows apples, pears and plums on 14 hectares. Harvest season runs from late August to early October.",
+    "claim": "The orchard grows apples on 14 hectares and sells cider at the farm shop.",
+    "label": "partial"
+  },
+  {
+    "id": "09-unsupported",
+    "source": "The orchard grows apples, pears and plums on 14 hectares. Harvest season runs from late August to early October.",
+    "claim": "The orchard employs forty seasonal workers from abroad.",
+    "label": "unsupported"
+  },
+  {
+    "id": "10-supported",
+    "source": "Students in the course build two projects and sit one final exam. The exam counts for 40 percent of the final grade.",
+    "claim": "The final exam is worth 40 percent of the course grade.",
+    "label": "supported"
+  },
+  {
+    "id": "10-partial",
+    "source": "Students in the course build two projects and sit one final exam. The exam counts for 40 percent of the final grade.",
+    "claim": "The final exam counts for 40 percent and students may use calculators.",
+    "label": "partial"
+  },
+  {
+    "id": "10-unsupported",
+    "source": "Students in the course build two projects and sit one final exam. The exam counts for 40 percent of the final grade.",
+    "claim": "The course is taught entirely online with recorded lectures.",
+    "label": "unsupported"
+  },
+  {
+    "id": "11-supported",
+    "source": "The bridge was completed in 1962 and spans 480 metres across the river. It carries two lanes of traffic in each direction.",
+    "claim": "The bridge spans 480 metres and was completed in 1962.",
+    "label": "supported"
+  },
+  {
+    "id": "11-partial",
+    "source": "The bridge was completed in 1962 and spans 480 metres across the river. It carries two lanes of traffic in each direction.",
+    "claim": "The bridge spans 480 metres and charges a toll of two dollars per car.",
+    "label": "partial"
+  },
+  {
+    "id": "11-unsupported",
+    "source": "The bridge was completed in 1962 and spans 480 metres across the river. It carries two lanes of traffic in each direction.",
+    "claim": "Engineers plan to widen the bridge to six lanes next year.",
+    "label": "unsupported"
+  },
+  {
+    "id": "12-supported",
+    "source": "The bakery sells sourdough loaves baked each morning at 5. Unsold bread is donated to the community kitchen in the evening.",
+    "claim": "Unsold bread from the bakery goes to the community kitchen.",
+    "label": "supported"
+  },
+  {
+    "id": "12-partial",
+    "source": "The bakery sells sourdough loaves baked each morning at 5. Unsold bread is donated to the community kitchen in the evening.",
+    "claim": "Unsold bread is donated each evening and the bakery also runs baking classes.",
+    "label": "partial"
+  },
+  {
+    "id": "12-unsupported",
+    "source": "The bakery sells sourdough loaves baked each morning at 5. Unsold bread is donated to the community kitchen in the evening.",
+    "claim": "The bakery won a national award for its croissants last spring.",
+    "label": "unsupported"
+  },
+  {
+    "id": "13-supported",
+    "source": "The telescope captured images of a comet passing 60 million kilometres from Earth. Astronomers tracked the comet for eleven nights.",
+    "claim": "Astronomers tracked the comet for eleven nights.",
+    "label": "supported"
+  },
+  {
+    "id": "13-partial",
+    "source": "The telescope captured images of a comet passing 60 million kilometres from Earth. Astronomers tracked the comet for eleven nights.",
+    "claim": "Astronomers tracked the comet for eleven nights using three telescopes in Chile.",
+    "label": "partial"
+  },
+  {
+    "id": "13-unsupported",
+    "source": "The telescope captured images of a comet passing 60 million kilometres from Earth. Astronomers tracked the comet for eleven nights.",
+    "claim": "The comet will return to the inner solar system in 40 years.",
+    "label": "unsupported"
+  },
+  {
+    "id": "14-supported",
+    "source": "The hotel has 86 rooms, a swimming pool and a small gym. Breakfast is served from 6 until 10 in the morning.",
+    "claim": "Breakfast at the hotel is served until 10 in the morning.",
+    "label": "supported"
+  },
+  {
+    "id": "14-partial",
+    "source": "The hotel has 86 rooms, a swimming pool and a small gym. Breakfast is served from 6 until 10 in the morning.",
+    "claim": "The hotel has 86 rooms and offers free airport transfers for guests.",
+    "label": "partial"
+  },
+  {
+    "id": "14-unsupported",
+    "source": "The hotel has 86 rooms, a swimming pool and a small gym. Breakfast is served from 6 until 10 in the morning.",
+    "claim": "The hotel restaurant serves dinner until midnight every night.",
+    "label": "unsupported"
+  },
+  {
+    "id": "15-supported",
+    "source": "The committee approved the budget of 2 million dollars for road repairs. Work begins in April and should finish before winter.",
+    "claim": "Road repairs received a budget of 2 million dollars.",
+    "label": "supported"
+  },
+  {
+    "id": "15-partial",
+    "source": "The committee approved the budget of 2 million dollars for road repairs. Work begins in April and should finish before winter.",
+    "claim": "The committee approved 2 million dollars and hired twelve new engineers.",
+    "label": "partial"
+  },
+  {
+    "id": "15-unsupported",
+    "source": "The committee approved the budget of 2 million dollars for road repairs. Work begins in April and should finish before winter.",
+    "claim": "Residents voted against the road repair plan in a referendum.",
+    "label": "unsupported"
+  },
+  {
+    "id": "16-supported",
+    "source": "The novel follows a sailor who crosses the Atlantic alone in 1934. It won the city literature prize the year after publication.",
+    "claim": "The novel is about a sailor crossing the Atlantic alone in 1934.",
+    "label": "supported"
+  },
+  {
+    "id": "16-partial",
+    "source": "The novel follows a sailor who crosses the Atlantic alone in 1934. It won the city literature prize the year after publication.",
+    "claim": "The novel follows a sailor in 1934 and was adapted into a film in 1960.",
+    "label": "partial"
+  },
+  {
+    "id": "16-unsupported",
+    "source": "The novel follows a sailor who crosses the Atlantic alone in 1934. It won the city literature prize the year after publication.",
+    "claim": "The author wrote the novel while living in a lighthouse.",
+    "label": "unsupported"
+  },
+  {
+    "id": "17-supported",
+    "source": "The factory produces 1200 bicycles each week. Most frames are painted blue, black or silver.",
+    "claim": "The factory makes 1200 bicycles per week.",
+    "label": "supported"
+  },
+  {
+    "id": "17-partial",
+    "source": "The factory produces 1200 bicycles each week. Most frames are painted blue, black or silver.",
+    "claim": "The factory produces 1200 bicycles weekly and exports half to Europe.",
+    "label": "partial"
+  },
+  {
+    "id": "17-unsupported",
+    "source": "The factory produces 1200 bicycles each week. Most frames are painted blue, black or silver.",
+    "claim": "Workers at the factory receive a bonus every December.",
+    "label": "unsupported"
+  },
+  {
+    "id": "18-supported",
+    "source": "The river survey found 34 fish species between the dam and the coast. Two species had not been recorded in the river for twenty years.",
+    "claim": "The survey recorded 34 fish species in the river.",
+    "label": "supported"
+  },
+  {
+    "id": "18-partial",
+    "source": "The river survey found 34 fish species between the dam and the coast. Two species had not been recorded in the river for twenty years.",
+    "claim": "The survey found 34 fish species and recommended closing the dam.",
+    "label": "partial"
+  },
+  {
+    "id": "18-unsupported",
+    "source": "The river survey found 34 fish species between the dam and the coast. Two species had not been recorded in the river for twenty years.",
+    "claim": "Fishing in the river is banned during the breeding season.",
+    "label": "unsupported"
+  },
+  {
+    "id": "19-supported",
+    "source": "The conference attracted 650 delegates from 28 countries. Workshops covered data privacy, robotics and climate modelling.",
+    "claim": "Delegates from 28 countries attended the conference.",
+    "label": "supported"
+  },
+  {
+    "id": "19-partial",
+    "source": "The conference attracted 650 delegates from 28 countries. Workshops covered data privacy, robotics and climate modelling.",
+    "claim": "The conference drew 650 delegates and published its proceedings online.",
+    "label": "partial"
+  },
+  {
+    "id": "19-unsupported",
+    "source": "The conference attracted 650 delegates from 28 countries. Workshops covered data privacy, robotics and climate modelling.",
+    "claim": "The next conference will be held in Singapore in June.",
+    "label": "unsupported"
+  },
+  {
+    "id": "20-supported",
+    "source": "The charity delivered food parcels to 900 families during the flood. Volunteers worked from a warehouse near the station.",
+    "claim": "Food parcels reached 900 families during the flood.",
+    "label": "supported"
+  },
+  {
+    "id": "20-partial",
+    "source": "The charity delivered food parcels to 900 families during the flood. Volunteers worked from a warehouse near the station.",
+    "claim": "The charity helped 900 families and raised 300000 dollars in donations.",
+    "label": "partial"
+  },
+  {
+    "id": "20-unsupported",
+    "source": "The charity delivered food parcels to 900 families during the flood. Volunteers worked from a warehouse near the station.",
+    "claim": "The charity plans to open offices in three more cities.",
+    "label": "unsupported"
+  },
+  {
+    "id": "21-supported",
+    "source": "The train journey from the capital to the coast takes three hours. Trains depart every hour from platform four.",
+    "claim": "Trains to the coast leave every hour from platform four.",
+    "label": "supported"
+  },
+  {
+    "id": "21-partial",
+    "source": "The train journey from the capital to the coast takes three hours. Trains depart every hour from platform four.",
+    "claim": "The train journey takes three hours and includes a dining car service.",
+    "label": "partial"
+  },
+  {
+    "id": "21-unsupported",
+    "source": "The train journey from the capital to the coast takes three hours. Trains depart every hour from platform four.",
+    "claim": "Passengers can buy discounted tickets through the mobile app.",
+    "label": "unsupported"
+  },
+  {
+    "id": "22-supported",
+    "source": "The study followed 420 adults for five years. Participants who walked daily had lower blood pressure on average.",
+    "claim": "The study tracked 420 adults over five years.",
+    "label": "supported"
+  },
+  {
+    "id": "22-partial",
+    "source": "The study followed 420 adults for five years. Participants who walked daily had lower blood pressure on average.",
+    "claim": "Daily walkers had lower blood pressure and slept two hours longer.",
+    "label": "partial"
+  },
+  {
+    "id": "22-unsupported",
+    "source": "The study followed 420 adults for five years. Participants who walked daily had lower blood pressure on average.",
+    "claim": "The researchers recommend walking ten thousand steps every day.",
+    "label": "unsupported"
+  },
+  {
+    "id": "23-supported",
+    "source": "The gallery exhibition shows paintings by six local artists. Entry is free for visitors under eighteen.",
+    "claim": "Six local artists have paintings in the gallery exhibition.",
+    "label": "supported"
+  },
+  {
+    "id": "23-partial",
+    "source": "The gallery exhibition shows paintings by six local artists. Entry is free for visitors under eighteen.",
+    "claim": "The exhibition shows six artists and runs until the end of September.",
+    "label": "partial"
+  },
+  {
+    "id": "23-unsupported",
+    "source": "The gallery exhibition shows paintings by six local artists. Entry is free for visitors under eighteen.",
+    "claim": "The gallery sells prints of the paintings in its shop.",
+    "label": "unsupported"
+  },
+  {
+    "id": "24-supported",
+    "source": "The wind farm generates enough electricity for 30000 homes. Its turbines stand 90 metres tall along the ridge.",
+    "claim": "The wind farm can power 30000 homes.",
+    "label": "supported"
+  },
+  {
+    "id": "24-partial",
+    "source": "The wind farm generates enough electricity for 30000 homes. Its turbines stand 90 metres tall along the ridge.",
+    "claim": "The turbines stand 90 metres tall and were built by a Danish company.",
+    "label": "partial"
+  },
+  {
+    "id": "24-unsupported",
+    "source": "The wind farm generates enough electricity for 30000 homes. Its turbines stand 90 metres tall along the ridge.",
+    "claim": "Local residents receive discounted electricity from the wind farm.",
+    "label": "unsupported"
+  }
+]
