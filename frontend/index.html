@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GroundCheck AI. Is that answer in the sources?</title>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header>
+  <p class="kicker">GroundCheck AI</p>
+  <h1>Is that answer actually<br>in the sources?</h1>
+  <p class="lede">Paste an AI answer and the documents it claims to use.
+  Every sentence gets a verdict, the closest evidence sentence, and the
+  words or numbers that appear in no source at all.</p>
+</header>
+<main>
+  <section class="inputs">
+    <label>AI answer
+      <textarea id="answer" rows="7"></textarea>
+    </label>
+    <label>Source document
+      <textarea id="source" rows="7"></textarea>
+    </label>
+    <div class="row">
+      <button id="check">Check the answer</button>
+      <button id="demo" class="quiet">Load the ferry example</button>
+      <span id="status" role="status"></span>
+    </div>
+  </section>
+  <section id="results" aria-live="polite"></section>
+</main>
+<footer>
+  <p>TF-IDF cosine, content word coverage, number checking and negation
+  checking. Runs locally, sends nothing anywhere.</p>
+</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>
