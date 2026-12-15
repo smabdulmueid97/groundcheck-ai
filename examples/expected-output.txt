@@ -1,0 +1,13 @@
+Groundedness: 33.3%  {'supported': 1, 'partial': 0, 'unsupported': 2}
+
+[SUPPORTED 0.82] The ferry leaves every 45 minutes and an adult return ticket costs 18 dollars.
+  evidence (Harbour timetable): The ferry to the island leaves the harbour every 45 minutes. A return ticket costs 18 dollars for adults and 9 dollars for children.
+  why: Close match with the evidence sentence below.
+
+[UNSUPPORTED 0.18] Children travel free on weekends.
+  evidence (Harbour timetable): A return ticket costs 18 dollars for adults and 9 dollars for children.
+  why: No evidence sentence covers this claim.
+
+[UNSUPPORTED 0.00] The crossing takes two hours in rough weather.
+  evidence (Harbour timetable): The ferry to the island leaves the harbour every 45 minutes.
+  why: No evidence sentence covers this claim.
